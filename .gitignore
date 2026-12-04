@@ -1,0 +1,65 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/output/
+/tmp/
+/.openai/
+/.wrangler/
+/vendor/*
+!/vendor/phpmailer/
+!/vendor/phpmailer/phpmailer/
+/vendor/phpmailer/phpmailer/*
+!/vendor/phpmailer/phpmailer/LICENSE
+!/vendor/phpmailer/phpmailer/src/
+/assets/uploads/
+/assets/documents/*
+!/assets/documents/Kennedy-Adosibe-Awine-CV-Updated.pdf
+/.dev-*.log
+/.install*.log
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/.vinext/
+/out/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# local credentials and environment overrides
+.env*
+!.env.example
+
+# local setup logs
+.dev-*.log
+.install*.log
+.install*-pid
+/tmp/phpmailer-download/
+/tmp/phpmailer-*.zip
+
+# vercel
+.vercel
+
+# typescript
+next-env.d.ts
+/dist/
+/.wrangler/
+/outputs/
+/work/
